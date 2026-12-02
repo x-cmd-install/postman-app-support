@@ -30,22 +30,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,027 · **Forks**: 895 · **Open issues**: 14,126 · **Contributors**: 53
+- **Stars**: 6,027 · **Forks**: 895 · **Open issues**: 14,127 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 10960 · **Open issues**: 3166 · **Commits**: 196
+- **Releases**: 0 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 10961 · **Open issues**: 3166 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 0 | 5 | 41 | 1 |
-| last60d | 2026-10-02 | 0 | 1 | 0 | 16 | 66 | 1 |
-| 90d | 2026-09-02 | 0 | 2 | 1 | 38 | 84 | 2 |
-| last180d | 2026-06-04 | 0 | 2 | 1 | 86 | 151 | 2 |
-| 360d | 2025-12-06 | 0 | 3 | 3 | 172 | 309 | 3 |
-| last720d | 2024-12-11 | 0 | 3 | 3 | 446 | 614 | 5 |
+| 30d | 2026-11-02 | 0 | 1 | 0 | 4 | 41 | 1 |
+| last60d | 2026-10-03 | 0 | 1 | 0 | 17 | 66 | 1 |
+| 90d | 2026-09-03 | 0 | 2 | 1 | 36 | 83 | 2 |
+| last180d | 2026-06-05 | 0 | 2 | 1 | 87 | 150 | 2 |
+| 360d | 2025-12-07 | 0 | 3 | 3 | 173 | 309 | 3 |
+| last720d | 2024-12-12 | 0 | 3 | 3 | 446 | 613 | 5 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for postman-app-support lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:11:39Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:11:32Z._
