@@ -34,18 +34,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 10964 · **Open issues**: 3165 · **Commits**: 196
+- **Releases**: 0 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 10965 · **Open issues**: 3164 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 0 | 6 | 25 | 1 |
-| last60d | 2026-10-09 | 0 | 1 | 0 | 17 | 61 | 1 |
-| 90d | 2026-09-09 | 0 | 2 | 1 | 35 | 79 | 2 |
-| last180d | 2026-06-11 | 0 | 2 | 1 | 89 | 144 | 2 |
-| 360d | 2025-12-13 | 0 | 3 | 3 | 169 | 301 | 3 |
-| last720d | 2024-12-18 | 0 | 3 | 3 | 431 | 602 | 5 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 6 | 24 | 1 |
+| last60d | 2026-10-10 | 0 | 1 | 0 | 18 | 60 | 1 |
+| 90d | 2026-09-10 | 0 | 2 | 1 | 33 | 78 | 2 |
+| last180d | 2026-06-12 | 0 | 2 | 1 | 90 | 143 | 2 |
+| 360d | 2025-12-14 | 0 | 3 | 2 | 170 | 300 | 3 |
+| last720d | 2024-12-19 | 0 | 3 | 3 | 429 | 597 | 5 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for postman-app-support lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:12:50Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:10:51Z._
