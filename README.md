@@ -14,13 +14,13 @@ x install postman-app-support
 
 ## OpenSSF Scorecard
 
-Overall score: **4.3 / 10**
+Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
+- **Code-Review** (0/10) — Found 2/27 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -30,7 +30,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,031 · **Forks**: 893 · **Open issues**: 14,146 · **Contributors**: 54
+- **Stars**: 6,031 · **Forks**: 892 · **Open issues**: 14,146 · **Contributors**: 53
 
 ## Totals (cumulative)
 
@@ -40,12 +40,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 3 | 22 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 0 | 14 | 58 | 1 |
-| 90d | 2026-10-02 | 0 | 1 | 0 | 23 | 82 | 1 |
-| last180d | 2026-07-04 | 0 | 2 | 1 | 80 | 148 | 2 |
-| 360d | 2026-01-05 | 0 | 3 | 2 | 165 | 307 | 3 |
-| last720d | 2025-01-10 | 0 | 3 | 3 | 423 | 600 | 5 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 3 | 22 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 0 | 12 | 58 | 1 |
+| 90d | 2026-10-03 | 0 | 1 | 0 | 23 | 82 | 1 |
+| last180d | 2026-07-05 | 0 | 2 | 1 | 80 | 148 | 2 |
+| 360d | 2026-01-06 | 0 | 3 | 2 | 165 | 303 | 3 |
+| last720d | 2025-01-11 | 0 | 3 | 3 | 421 | 600 | 5 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for postman-app-support lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:52:44Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:17:24Z._

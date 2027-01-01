@@ -14,13 +14,13 @@ x install postman-app-support
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.3 / 10**
+总评分: **4.1 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
+- **Code-Review** (0/10) — Found 2/27 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -30,7 +30,7 @@ x install postman-app-support
 
 ## 流行度
 
-- **Star**: 6,031 · **Fork**: 893 · **开放 issue**: 14,146 · **贡献者**: 54
+- **Star**: 6,031 · **Fork**: 892 · **开放 issue**: 14,146 · **贡献者**: 53
 
 ## 累计统计
 
@@ -40,12 +40,12 @@ x install postman-app-support
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 3 | 22 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 0 | 14 | 58 | 1 |
-| 90d | 2026-10-02 | 0 | 1 | 0 | 23 | 82 | 1 |
-| last180d | 2026-07-04 | 0 | 2 | 1 | 80 | 148 | 2 |
-| 360d | 2026-01-05 | 0 | 3 | 2 | 165 | 307 | 3 |
-| last720d | 2025-01-10 | 0 | 3 | 3 | 423 | 600 | 5 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 3 | 22 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 0 | 12 | 58 | 1 |
+| 90d | 2026-10-03 | 0 | 1 | 0 | 23 | 82 | 1 |
+| last180d | 2026-07-05 | 0 | 2 | 1 | 80 | 148 | 2 |
+| 360d | 2026-01-06 | 0 | 3 | 2 | 165 | 303 | 3 |
+| last720d | 2025-01-11 | 0 | 3 | 3 | 421 | 600 | 5 |
 
 ## 改进这些数据
 
@@ -56,4 +56,4 @@ postman-app-support 的安装元数据由 [x-cmd/install](https://github.com/x-c
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:52:45Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:17:25Z._
